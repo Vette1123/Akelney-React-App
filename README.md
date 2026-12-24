@@ -87,4 +87,4 @@ The app runs at `http://localhost:3000`.
 
 ---
 
-Built by [Mohamed Gado](https://mohamedgado.com) · 2022
+Built by [Mohamed Gado](https://www.mohamedgado.com) ([project page](https://www.mohamedgado.com/projects/akelney-react-app)) · 2022
